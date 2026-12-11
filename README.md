@@ -4,6 +4,7 @@ Custom Kintex-7 XC7K325T development board with onboard QSPI configuration flash
 
 Kintex-7 FPGA – AMD/Xilinx XC7K325T-2FFG900I
 
+https://luis-haro-2.365.altium.com/designs/211C6264-E158-40F0-A13B-6C2A0A64AA11
 This board is still in development and testing I have put some of the completed schematic sheets below
 
 <img width="1019" height="729" alt="image" src="https://github.com/user-attachments/assets/74235667-923e-4f46-b2a0-5457351f8e2d" />
