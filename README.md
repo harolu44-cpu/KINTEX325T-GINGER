@@ -1,8 +1,15 @@
-# XC7A50T-CSG325-AI-ACCELERATOR-BOARD
-Compact Artix-7 XC7A50T PCIe Gen2 x4 AI accelerator board with onboard configuration flash and high-speed FPGA compute for custom machine learning and DSP workloads.
+# XC7K325T-KINTEX-7-DEVELOPMENT-BOARD
+
+Custom Kintex-7 XC7K325T development board with onboard QSPI configuration flash, Gigabit Ethernet, DDR3L memory, JTAG/UART connectivity, and expansion headers for FPGA prototyping, embedded systems, and high-speed digital design.
+
+Kintex-7 FPGA – AMD/Xilinx XC7K325T-2FFG900I
+
+This board is still in development and testing I have put some of the completed schematic sheets below
+
+<img width="1019" height="729" alt="image" src="https://github.com/user-attachments/assets/74235667-923e-4f46-b2a0-5457351f8e2d" />
+<img width="958" height="687" alt="image" src="https://github.com/user-attachments/assets/d987dc1c-964e-428f-8e45-8488e633ebc2" />
+<img width="933" height="658" alt="image" src="https://github.com/user-attachments/assets/604ed7af-7aa5-4401-b004-e567f977453c" />
+<img width="1023" height="717" alt="image" src="https://github.com/user-attachments/assets/8b87e70a-99d5-4ec4-8cef-dea750b69594" />
 
 
-Artix 7 - https://www.digikey.com/en/products/detail/amd/XC7A50T-1CSG325C/5039516
-<img width="957" height="632" alt="image" src="https://github.com/user-attachments/assets/05e27197-e219-412f-8ec9-cab2b1303592" />
-<img width="851" height="466" alt="image" src="https://github.com/user-attachments/assets/3f9d79e5-2f65-476a-8db9-f8ff0087c98b" />
 
