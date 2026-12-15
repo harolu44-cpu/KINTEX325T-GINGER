@@ -6,7 +6,8 @@ Kintex-7 FPGA – AMD/Xilinx XC7K325T-2FFG900I
 
 https://luis-haro-2.365.altium.com/designs/211C6264-E158-40F0-A13B-6C2A0A64AA11
 
-This board is still in development and testing I have put some of the completed schematic sheets below
+This board is still in development and testing I have put some of the completed schematic sheets below.
+
 The sheets include QSPI, DDR3L memory using Vivado for pin layout, JTAG and UART, Gigabit Ethernet.
 Things I am working on are the expansion headers and then I will start designing the PCB.
 
