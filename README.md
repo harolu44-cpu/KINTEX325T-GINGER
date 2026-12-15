@@ -12,6 +12,9 @@ This board is still in development and testing I have put some of the completed 
 <img width="958" height="687" alt="image" src="https://github.com/user-attachments/assets/d987dc1c-964e-428f-8e45-8488e633ebc2" />
 <img width="933" height="658" alt="image" src="https://github.com/user-attachments/assets/604ed7af-7aa5-4401-b004-e567f977453c" />
 <img width="1023" height="717" alt="image" src="https://github.com/user-attachments/assets/8b87e70a-99d5-4ec4-8cef-dea750b69594" />
+<img width="1199" height="837" alt="image" src="https://github.com/user-attachments/assets/8340e84c-bcfe-4677-aa9e-81fc2d000d5d" />
+<img width="1182" height="828" alt="image" src="https://github.com/user-attachments/assets/7fc50cfd-8ad7-4ddc-9a51-ebc2c4a312f1" />
+
 
 
 
