@@ -9,7 +9,9 @@ https://luis-haro-2.365.altium.com/designs/211C6264-E158-40F0-A13B-6C2A0A64AA11
 This board is still in development and testing I have put some of the completed schematic sheets below.
 
 The sheets include QSPI, DDR3L memory using Vivado for pin layout, JTAG and UART, Gigabit Ethernet.
-Things I am working on are the expansion headers and then I will start designing the PCB.
+Things I am working on are the PCB layout and connections.
+<img width="1166" height="416" alt="image" src="https://github.com/user-attachments/assets/5e5af4be-51cc-4ca4-82f2-b09bfc3cc9e1" />
+
 
 <img width="1019" height="729" alt="image" src="https://github.com/user-attachments/assets/74235667-923e-4f46-b2a0-5457351f8e2d" />
 <img width="958" height="687" alt="image" src="https://github.com/user-attachments/assets/d987dc1c-964e-428f-8e45-8488e633ebc2" />
