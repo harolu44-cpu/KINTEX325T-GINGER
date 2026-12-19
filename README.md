@@ -21,6 +21,8 @@ Things I am working on are the PCB layout and connections.
 <img width="1199" height="837" alt="image" src="https://github.com/user-attachments/assets/8340e84c-bcfe-4677-aa9e-81fc2d000d5d" />
 <img width="1121" height="787" alt="image" src="https://github.com/user-attachments/assets/30c1cdaf-5128-4293-bc48-66798f18144b" />
 <img width="1182" height="828" alt="image" src="https://github.com/user-attachments/assets/7fc50cfd-8ad7-4ddc-9a51-ebc2c4a312f1" />
+<img width="1106" height="790" alt="image" src="https://github.com/user-attachments/assets/87700555-ac68-48b5-812c-5d7bd3073656" />
+<img width="910" height="718" alt="image" src="https://github.com/user-attachments/assets/2abd3440-9908-415c-a632-d20a9e9c8db4" />
 
 
 
