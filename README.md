@@ -11,6 +11,7 @@ This board is still in development and testing I have put some of the completed 
 The sheets include QSPI, DDR3L memory using Vivado for pin layout, JTAG and UART, Gigabit Ethernet.
 Things I am working on are the PCB layout and connections.
 <img width="1166" height="416" alt="image" src="https://github.com/user-attachments/assets/5e5af4be-51cc-4ca4-82f2-b09bfc3cc9e1" />
+<img width="896" height="1134" alt="image" src="https://github.com/user-attachments/assets/4b7716c2-d7bf-49e4-acf5-74ba392e179a" />
 
 
 <img width="1019" height="729" alt="image" src="https://github.com/user-attachments/assets/74235667-923e-4f46-b2a0-5457351f8e2d" />
